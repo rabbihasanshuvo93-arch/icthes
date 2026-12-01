@@ -1,0 +1,6 @@
+rabbi-hasan-shuvo-portfolio/
+├── index.html          # Your complete single-file portfolio website
+├── README.md           # Project documentation for your GitHub repository
+├── .gitignore          # Files to exclude from Git tracking
+└── images/
+    └── profile.jpg     # Place your real portrait photo here
